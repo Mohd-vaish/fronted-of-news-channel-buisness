@@ -1,0 +1,18 @@
+SURESH KUMAR BUSINESS ADVISORY — ADVISORY NOTE
+Updated local-preview package
+
+Changes in this update:
+- Added root favicon.ico copy to reduce local preview favicon 404 requests.
+- Corrected HTML size inconsistency in QA matrix to 9,334 bytes.
+- Marked design-reference comparison, automated overflow measurement and production CTA verification as partial/unverified instead of overstating them.
+- Added RELEASE_CHECKLIST.md documenting unresolved production steps.
+- Updated README to state test scope and local-preview limitations.
+
+Project content and structure were retained; copy was not taken from a third-party template.
+
+Verified scope: source inspection, asset/path checks, file size, and supplied screenshot review.
+Not verified: original design-reference match (references unavailable), Gmail/Outlook/Apple Mail, Litmus/Email on Acid, production links/image hosting, or Google Drive sharing.
+
+HTML size: 9,334 bytes (below 100KB).
+
+Package status: local preview/review deliverable; not ready for live campaign until release checklist is completed.

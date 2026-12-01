@@ -1,0 +1,9 @@
+﻿Environment,Width_PX,Date_Time,Result,Evidence_File,Findings
+Browser desktop — Microsoft Edge,1200,2026-12-01,VISUAL_PASS,evidence/desktop-1200-edge-top.webp; evidence/desktop-1200-edge-footer.webp,"User-provided screenshots reviewed. Newsletter appears centered at 600px with hero, resource cards, CTA and footer visible. Not an email-client compatibility test. Root favicon.ico is included in updated package to address the browser favicon request."
+Browser tablet — Google Chrome,600,2026-12-01,VISUAL_PASS,evidence/tablet-600-chrome-top.webp; evidence/tablet-600-chrome-resources-cta.webp; evidence/tablet-600-chrome-footer.webp,"User-provided screenshots reviewed. Header, hero, three resource cards, closing CTA and footer visually fit. Root favicon.ico is included in updated package to address the browser favicon request."
+Browser mobile — Google Chrome,480,2026-12-01,VISUAL_PASS,evidence/mobile-480-chrome.webp,User-provided screenshot reviewed. Main content and CTA visually fit the viewport. Root favicon.ico is included in updated package to address the browser favicon request.
+Browser mobile — Google Chrome,375,2026-12-01,VISUAL_PASS,evidence/mobile-375-chrome.webp,User-provided screenshot reviewed. Main heading wraps and visible content fits. Visual check only. Root favicon.ico is included in updated package to address the browser favicon request.
+Gmail web,0,2026-12-01,NOT_TESTED,,Not tested in Gmail; no compatibility claim.
+Outlook desktop,0,2026-12-01,NOT_TESTED,,Not tested in Outlook; no compatibility claim.
+Apple Mail,0,2026-12-01,NOT_TESTED,,Not tested in Apple Mail; no compatibility claim.
+Litmus or Email on Acid,0,2026-12-01,NOT_TESTED,,No third-party email rendering service test performed.
